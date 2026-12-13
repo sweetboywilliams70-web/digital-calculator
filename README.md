@@ -1,4 +1,4 @@
-My First Calculator Project 
+My First Calculator Projecs
 
 "HTML5" (https://img.shields.io/badge/HTML5-Structure-orange?logo=html5&logoColor=white)
 "CSS3" (https://img.shields.io/badge/CSS3-Styling-blue?logo=css3&logoColor=white)
@@ -68,4 +68,5 @@ Yaounde International Business School (YIBS)
 
 ⭐ Thank you for visiting my first calculator project!
 l
-Code Today, Innovate Tomorrow.
+goood
+
